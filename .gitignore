@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+
+# React
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
